@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Tideline Company for Cleaning</title>
+  <meta name="description" content="Explore specialized industrial, commercial, and residential cleaning services. From hydro jetting to water tank disinfection across Saudi Arabia.">
+  <link rel="icon" href="image/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div id="nav-overlay" style="position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:800;display:none;opacity:0;transition:opacity 0.4s;"></div>
+  <style>#nav-overlay.show { display:block; opacity:1; }</style>
+
+  <header class="site-header" id="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="image/logo.webp" alt="TideLine Logo" class="logo-img" loading="lazy">
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-item">Home</a></li>
+        <li><a href="about.html" class="nav-item">About</a></li>
+        <li><a href="services.html" class="nav-item active">Services</a></li>
+        <li><a href="contact.html" class="nav-item">Contact</a></li>
+      </ul>
+      <a href="quote.html" class="nav-cta">Get a Quote <i class="fas fa-arrow-right"></i></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="pg-hero" style="background: linear-gradient(rgba(30,42,58,0.85), rgba(15,30,46,0.85)), url('image/RC!.webp') center/cover no-repeat;">
+    <div class="hero-orb orb-1" style="opacity:0.35;"></div>
+    <div class="pg-hero-inner">
+      <div class="label" data-anim>What We Do</div>
+      <h1 data-anim data-delay="1">Our <span class="accent">Services</span></h1>
+      <p data-anim data-delay="2">Comprehensive cleaning and maintenance solutions for every environment &mdash; powered by technology, guided by compliance, delivered with care.</p>
+      <div class="breadcrumb" data-anim data-delay="3">
+        <a href="index.html">Home</a><span class="sep"><i class="fas fa-chevron-right"></i></span><span>Services</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES LISTING -->
+  <section class="services-section section-pad" style="position:relative;overflow:hidden;">
+    <div class="hero-orb orb-2" style="top:10%;right:-5%;opacity:0.15;width:500px;height:500px;"></div>
+    <div class="hero-orb orb-3" style="bottom:10%;left:-5%;opacity:0.1;width:600px;height:600px;"></div>
+
+    <div class="container" style="position:relative;z-index:2;" id="services-listing-container">
+      <div class="filter-controls" id="filter-controls">
+        <button class="view-all-btn" id="show-all-btn"><i class="fas fa-th-large"></i> View All Services</button>
+      </div>
+
+      <!-- DIVISION ONE: CLEANING -->
+      <div class="sec-head center" id="division-cleaning" data-anim style="margin-bottom:40px;scroll-margin-top:120px;">
+        <div class="label">Division One</div>
+        <h3 style="font-family:var(--font-head);font-size:1.9rem;color:var(--white);margin-top:10px;">
+          <i class="fas fa-broom" style="color:var(--fire);margin-right:10px;"></i>Cleaning Division
+        </h3>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+        <div class="svc-card" id="svc-industrial" data-anim>
+          <div class="svc-card-img"><img src="./image/IC1.jpeg" alt="Industrial Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-industry"></i></div></div>
+          <div class="svc-card-content"><h3>Industrial Cleaning</h3><p class="svc-card-tagline">Factories, plants, machinery, confined spaces</p></div>
+        </div>
+        <div class="svc-card" id="svc-commercial" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/CC1.jpeg" alt="Commercial Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-building"></i></div></div>
+          <div class="svc-card-content"><h3>Commercial Cleaning</h3><p class="svc-card-tagline">Offices, facade/high-rise glass, schools, stadiums</p></div>
+        </div>
+        <div class="svc-card" id="svc-residential" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/RC!.webp" alt="Residential Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-house-chimney-crack"></i></div></div>
+          <div class="svc-card-content"><h3>Residential Cleaning Service</h3><p class="svc-card-tagline">Carpet, sofa, floor, deep clean, move in/out</p></div>
+        </div>
+        <div class="svc-card" id="svc-specialist" data-anim>
+          <div class="svc-card-img"><img src="./image/SC1.jpeg" alt="Specialist Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-star"></i></div></div>
+          <div class="svc-card-content"><h3>Specialist Cleaning Solutions</h3><p class="svc-card-tagline">Hospitals, escalators, swimming pools, hotel support</p></div>
+        </div>
+        <div class="svc-card" id="svc-water" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/wt1.jpeg" alt="Water Tank Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-faucet-drip"></i></div></div>
+          <div class="svc-card-content"><h3>Water Tank Cleaning</h3><p class="svc-card-tagline">Sludge/algae removal, portable tanks, health standards</p></div>
+        </div>
+        <div class="svc-card" id="svc-kitchen" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/KH1.jpeg" alt="Kitchen Hood Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-wind"></i></div></div>
+          <div class="svc-card-content"><h3>Kitchen Hood Cleaning</h3><p class="svc-card-tagline">Hoods, ducts, exhaust, Saudi hygiene compliance</p></div>
+        </div>
+        <div class="svc-card" id="svc-ac-duct" data-anim>
+          <div class="svc-card-img"><img src="./image/ACD1.jpeg" alt="AC Duct Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-fan"></i></div></div>
+          <div class="svc-card-content"><h3>AC Duct Cleaning</h3><p class="svc-card-tagline">Air quality improvement, dust removal, sanitization</p></div>
+        </div>
+        <div class="svc-card" id="svc-container" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/c2.jpg" alt="Container Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-box-open"></i></div></div>
+          <div class="svc-card-content"><h3>Container Cleaning &amp; Fumigation</h3><p class="svc-card-tagline">Shipping containers, cargo sanitization, cross-contamination</p></div>
+        </div>
+        <div class="svc-card" id="svc-ship-tanker" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/soc1.jpeg" alt="Ship Oil Tanker Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-ship"></i></div></div>
+          <div class="svc-card-content"><h3>Ship Oil Tanker Cleaning</h3><p class="svc-card-tagline">Sludge removal, cargo tank cleaning, maritime compliance</p></div>
+        </div>
+        <div class="svc-card" id="svc-crude-tanker" data-anim>
+          <div class="svc-card-img"><img src="./image/co1.jpeg" alt="Crude Oil Tanker Cleaning" loading="lazy"><div class="svc-card-icon"><i class="fas fa-droplet"></i></div></div>
+          <div class="svc-card-content"><h3>Crude Oil Tanker Cleaning</h3><p class="svc-card-tagline">Heavy crude sludge, sediment removal, tank maintenance</p></div>
+        </div>
+        <div class="svc-card" id="svc-landscape" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/LC1.jpeg" alt="Landscape Services" loading="lazy"><div class="svc-card-icon"><i class="fas fa-leaf"></i></div></div>
+          <div class="svc-card-content"><h3>Landscape Services</h3><p class="svc-card-tagline">Garden design, softscape/hardscape, irrigation, O&amp;M</p></div>
+        </div>
+        <div class="svc-card" id="svc-equipment" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/CE1.jpeg" alt="Cleaning Equipment" loading="lazy"><div class="svc-card-icon"><i class="fas fa-tools"></i></div></div>
+          <div class="svc-card-content"><h3>Cleaning Equipment</h3><p class="svc-card-tagline">High-pressure washers, vacuums, scrubbers, tools</p></div>
+        </div>
+        <div class="svc-card" id="svc-medical" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/ME1.jpeg" alt="Medical Equipment" loading="lazy"><div class="svc-card-icon"><i class="fas fa-briefcase-medical"></i></div></div>
+          <div class="svc-card-content"><h3>Medical Equipment &amp; Disposables</h3><p class="svc-card-tagline">AEDs, first aid, PPE, wheelchairs, clinical supplies</p></div>
+        </div>
+      </div>
+
+      <!-- DIVISION TWO: MAINTENANCE -->
+      <div class="sec-head center" id="division-maintenance" data-anim style="margin-bottom:40px;scroll-margin-top:120px;margin-top:80px;">
+        <div class="label">Division Two</div>
+        <h3 style="font-family:var(--font-head);font-size:1.9rem;color:var(--white);margin-top:10px;">
+          <i class="fas fa-wrench" style="color:var(--fire);margin-right:10px;"></i>Maintenance Division
+        </h3>
+      </div>
+
+      <div class="services-grid">
+        <div class="svc-card" id="svc-electrical" data-anim>
+          <div class="svc-card-img"><img src="./image/service/Electrical Fittings &amp; Fixtures Repairing &amp; Maintenance 1.png" alt="Electrical" loading="lazy"><div class="svc-card-icon"><i class="fas fa-bolt"></i></div></div>
+          <div class="svc-card-content"><h3>Electrical Fittings &amp; Fixtures</h3><p class="svc-card-tagline">Reliable repairs, fittings, and preventive maintenance</p></div>
+        </div>
+        <div class="svc-card" id="svc-glass-aluminum" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/service/Glass &amp; Aluminum Installation &amp; Maintenance 1.png" alt="Glass &amp; Aluminum" loading="lazy"><div class="svc-card-icon"><i class="fas fa-window-maximize"></i></div></div>
+          <div class="svc-card-content"><h3>Glass &amp; Aluminum Installation</h3><p class="svc-card-tagline">Professional installation and upkeep of glass systems</p></div>
+        </div>
+        <div class="svc-card" id="svc-hvac" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/service/Air-Conditioning, Ventilation &amp; Air Filtration Systems 1.png" alt="HVAC" loading="lazy"><div class="svc-card-icon"><i class="fas fa-snowflake"></i></div></div>
+          <div class="svc-card-content"><h3>Air-Conditioning &amp; Ventilation</h3><p class="svc-card-tagline">Installation and maintenance of HVAC systems</p></div>
+        </div>
+        <div class="svc-card" id="svc-plumbing" data-anim>
+          <div class="svc-card-img"><img src="./image/service/Plumbing &amp; Sanitary Installation1.png" alt="Plumbing" loading="lazy"><div class="svc-card-icon"><i class="fas fa-shower"></i></div></div>
+          <div class="svc-card-content"><h3>Plumbing &amp; Sanitary Installation</h3><p class="svc-card-tagline">Complete plumbing installations with leak-free guarantees</p></div>
+        </div>
+        <div class="svc-card" id="svc-carpentry" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/service/Carpentry &amp; Wood Flooring Works1.png" alt="Carpentry" loading="lazy"><div class="svc-card-icon"><i class="fas fa-hammer"></i></div></div>
+          <div class="svc-card-content"><h3>Carpentry &amp; Wood Flooring</h3><p class="svc-card-tagline">Custom carpentry, joinery, and wood flooring solutions</p></div>
+        </div>
+        <div class="svc-card" id="svc-painting" data-anim data-delay="2">
+          <div class="svc-card-img"><img src="./image/service/Painting Contracting1.png" alt="Painting" loading="lazy"><div class="svc-card-icon"><i class="fas fa-paint-roller"></i></div></div>
+          <div class="svc-card-content"><h3>Painting Contracting</h3><p class="svc-card-tagline">Interior and exterior painting with premium finishes</p></div>
+        </div>
+        <div class="svc-card" id="svc-fire-safety" data-anim>
+          <div class="svc-card-img"><img src="./image/service/Fire &amp; Safety Systems1.png" alt="Fire Safety" loading="lazy"><div class="svc-card-icon"><i class="fas fa-fire-extinguisher"></i></div></div>
+          <div class="svc-card-content"><h3>Fire &amp; Safety Systems</h3><p class="svc-card-tagline">Installation, inspection, and maintenance of safety systems</p></div>
+        </div>
+        <div class="svc-card" id="svc-swimming-pools" data-anim data-delay="1">
+          <div class="svc-card-img"><img src="./image/service/Swimming Pools Installation Works1.png" alt="Swimming Pools" loading="lazy"><div class="svc-card-icon"><i class="fas fa-person-swimming"></i></div></div>
+          <div class="svc-card-content"><h3>Swimming Pools Installation</h3><p class="svc-card-tagline">Design and installation of premium swimming pools</p></div>
+        </div>
+      </div>
+    </div><!-- /services-listing-container -->
+
+    <!-- SERVICE DETAIL SECTIONS -->
+    <div class="services-detail-wrap" id="services-detail-wrap" style="display:none;">
+
+      <!-- Industrial -->
+      <div class="svc-detail-section" id="detail-industrial">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/IC1.jpeg" alt="Industrial Cleaning" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Advanced Engineering</div>
+              <h2>Industrial Cleaning</h2>
+              <p class="detail-desc">Tideline delivers safe, efficient, and compliant cleaning solutions for factories, warehouses, plants, and industrial facilities. Our industrial cleaning protocols are designed to improve operational efficiency and safety.</p>
+              <p class="detail-desc">We specialise in high-pressure water jetting, chemical cleaning, and mechanical descaling for the most demanding industrial environments.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Factory and Plant Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Machinery and Equipment Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> High-Pressure Water Jet Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Tank, Silo and Vessel Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Hazardous Waste Management</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Confined Space Cleaning</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Consultation</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Call Support</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/IC3.jpeg" alt="Industrial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/IC2.jpeg" alt="Industrial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/IC4.jpeg" alt="Industrial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Commercial -->
+      <div class="svc-detail-section" id="detail-commercial">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Corporate Solutions</div>
+              <h2>Commercial Cleaning</h2>
+              <p class="detail-desc">Professional commercial cleaning services committed to maintaining clean, safe, and productive work environments across offices, retail spaces, schools, and stadiums.</p>
+              <p class="detail-desc">From daily janitorial tasks to specialized facade maintenance and deep sanitization, our commercial cleaning services reflect the standards of your business.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Contract Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Janitorial Services</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Facade Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> High Rise Glass Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Office Deep Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Move Out / Move In Cleaning</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Schedule Service</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Direct Line</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/CC1.jpeg" alt="Commercial Cleaning" loading="lazy"></div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/CC2.jpeg" alt="Commercial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/CC3.jpeg" alt="Commercial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/CC4.jpeg" alt="Commercial Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Residential -->
+      <div class="svc-detail-section" id="detail-residential">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/RC!.webp" alt="Residential Cleaning" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Home Wellbeing</div>
+              <h2>Residential Cleaning Service</h2>
+              <p class="detail-desc">A trusted residential cleaning service provider dedicated to creating clean, healthy, and comfortable living spaces. Our specialists pay attention to every detail.</p>
+              <p class="detail-desc">From upholstery steam treatment to thorough floor care, we ensure your home is returned to its absolute best condition.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Full Home Deep Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Carpet &amp; Sofa Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Floor Polishing &amp; Care</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Upholstery Steam Treatment</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Move-In / Move-Out Sanitisation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Villa Deep Cleaning</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Home Detail</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Personal Manager</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/RC2.webp" alt="Residential Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/RC!.webp" alt="Residential Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/RC3.jpg" alt="Residential Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specialist -->
+      <div class="svc-detail-section" id="detail-specialist">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Specialised Care</div>
+              <h2>Specialist Cleaning Solutions</h2>
+              <p class="detail-desc">We handle complex environments requiring niche expertise, including hospital-grade sanitization, escalator deep cleaning, and swimming pool maintenance.</p>
+              <p class="detail-desc">Tideline offers bespoke solutions for unique infrastructure with specialized teams trained in the latest safety and hygiene protocols.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Hospital &amp; Clinical Sanitisation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Escalator &amp; Elevator Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Swimming Pool Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Hotel Support Services</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Event Post-Cleanup</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> High-Traffic Venue Disinfection</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Request Specialist</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Support Line</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/SC1.jpeg" alt="Specialist Cleaning" loading="lazy"></div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/SC1.jpeg" alt="Specialist Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/sc2.webp" alt="Specialist Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/sc3.webp" alt="Specialist Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Water Tank -->
+      <div class="svc-detail-section" id="detail-water">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/wt1.jpeg" alt="Water Tank Cleaning" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Public Health</div>
+              <h2>Water Tank Cleaning</h2>
+              <p class="detail-desc">Reliable water tank cleaning services across Saudi Arabia ensuring safe, clean, and hygienic water storage for residential, commercial, and industrial clients.</p>
+              <p class="detail-desc">We follow a rigorous 6-stage cleaning and disinfection process, starting with thorough inspection and ending with laboratory-certified water testing.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Sludge and Algae Removal</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Harmful Bacteria Elimination</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Drinking Water Tank Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Municipality-Approved Disinfection</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Accredited Water Testing</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Compliance Certification</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Request Testing</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Expert Advice</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/wt1.jpeg" alt="Water Tank Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/wtc2.webp" alt="Water Tank Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/wtc3.webp" alt="Water Tank Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kitchen Hood -->
+      <div class="svc-detail-section" id="detail-kitchen">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Fire Safety</div>
+              <h2>Kitchen Hood Cleaning</h2>
+              <p class="detail-desc">Professional kitchen hood cleaning services ensuring grease-free, hygienic, and fire-safe kitchen environments for restaurants, hotels, and commercial kitchens.</p>
+              <p class="detail-desc">Our specialized degreasing techniques reach deep into vertical and horizontal ductwork, ensuring the entire exhaust system is restored to bare metal.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Hood &amp; Filter Deep Degreasing</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Internal Ductwork Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Exhaust Fan Blade Service</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Civil Defence Compliance Reports</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Fire Risk Assessment</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Baffle Filter Replacement</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Fire Check</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Call Now</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/KH1.jpeg" alt="Kitchen Hood Cleaning" loading="lazy"></div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/KH1.jpeg" alt="Kitchen Hood Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/KH1.jpeg" alt="Kitchen Hood Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/KH1.jpeg" alt="Kitchen Hood Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AC Duct -->
+      <div class="svc-detail-section" id="detail-ac-duct">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/ACD1.jpeg" alt="AC Duct Cleaning" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Indoor Air Quality</div>
+              <h2>AC Duct Cleaning</h2>
+              <p class="detail-desc">Professional AC duct cleaning services to improve indoor air quality and system efficiency using robotic cameras and high-powered HEPA vacuums.</p>
+              <p class="detail-desc">Clean air ducts are vital for health and energy efficiency. We utilize specialized agitation tools ensuring thorough removal of all contaminants.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Robotic Duct Inspection</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> HEPA Filter Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Antimicrobial Fogging</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Blower Fan Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Dust &amp; Mold Removal</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Air Quality Certification</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Schedule Inspection</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Expert Support</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/ACD4.jpeg" alt="AC Duct Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/ACD2.jpeg" alt="AC Duct Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/ACD3.jpeg" alt="AC Duct Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Container -->
+      <div class="svc-detail-section" id="detail-container">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Logistics Safety</div>
+              <h2>Container Cleaning &amp; Fumigation</h2>
+              <p class="detail-desc">Certified container cleaning and fumigation services for shipping and storage units, ensuring containers are free from pests, odors, and contaminants.</p>
+              <p class="detail-desc">Our services are fully compliant with IMO and local port authority standards, ensuring cargo travels in a safe and sanitary environment.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> IMO Standard Fumigation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Shipping Container Sanitisation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Odor Neutralization</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Pest Exclusion Systems</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Cross-Contamination Control</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Fumigation Certificates</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Eliminate Pests</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Emergency Service</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/C1.jpeg" alt="Container Cleaning" loading="lazy"></div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/c2.jpg" alt="Container Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/c3.webp" alt="Container Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/c4.webp" alt="Container Cleaning" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ship Oil Tanker -->
+      <div class="svc-detail-section" id="detail-ship-tanker">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/soc1.jpeg" alt="Ship Oil Tanker Cleaning" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Maritime Solutions</div>
+              <h2>Ship Oil Tanker Cleaning</h2>
+              <p class="detail-desc">Specialized cleaning for ship oil tankers, handling sludge removal and cargo tank preparation following strict MARPOL and IMO regulations.</p>
+              <p class="detail-desc">Our offshore teams are trained in confined space entry, gas-freeing, and sludge dewatering using specialized tank washing machines.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Crude/Product Tank Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Sludge Dewatering &amp; Removal</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Gas-Free Certification Support</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> MARPOL Compliance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Confined Space Entry Teams</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Tank Washing &amp; Desludging</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Consultation</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Offshore Support</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/soc1.jpeg" alt="Ship Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/soc2.jpeg" alt="Ship Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/soc3.webp" alt="Ship Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crude Oil Tanker -->
+      <div class="svc-detail-section" id="detail-crude-tanker">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Energy Infrastructure</div>
+              <h2>Crude Oil Tanker Cleaning</h2>
+              <p class="detail-desc">Heavy-duty cleaning for crude oil storage tankers and vessels, specializing in removing heavy paraffin wax and sediment buildup.</p>
+              <p class="detail-desc">Our industrial teams use advanced robotic tank cleaning systems and highly trained personnel for manual entry in complex configurations.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Heavy Sludge Management</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Paraffin Wax Removal</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> VOC Control &amp; Monitoring</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Robotic Tank Cleaning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> API 653 Compliance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Waste Disposal Certificates</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Assessment</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Industrial Team</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/co1.jpeg" alt="Crude Oil Tanker Cleaning" loading="lazy"></div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/co1.jpeg" alt="Crude Oil Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/soc1.jpeg" alt="Crude Oil Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/soc2.jpeg" alt="Crude Oil Tanker" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Landscape -->
+      <div class="svc-detail-section" id="detail-landscape">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/LC1.jpeg" alt="Landscape Services" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Green Spaces</div>
+              <h2>Landscape Services</h2>
+              <p class="detail-desc">Complete landscape design and maintenance services, from garden creation to full O&amp;M contracts for commercial and residential properties across the Kingdom.</p>
+              <p class="detail-desc">Our landscape team handles everything from initial design and planting through to irrigation installation and ongoing maintenance contracts.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Garden Design &amp; Layout</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Softscape &amp; Hardscape</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Irrigation System Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Tree &amp; Shrub Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Lawn Care &amp; Turf</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> O&amp;M Contracts</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Design Quote</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Landscape Team</a>
+              </div>
+            </div>
+          </div>
+          <h3 class="svc-gallery-title"><i class="fas fa-images"></i> Service Gallery</h3>
+          <div class="svc-gallery-grid">
+            <div class="gallery-item"><img src="./image/LC1.jpeg" alt="Landscape" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/LC1.jpeg" alt="Landscape" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+            <div class="gallery-item"><img src="./image/LC1.jpeg" alt="Landscape" loading="lazy"><div class="gallery-overlay"><div class="gallery-ico"><i class="fas fa-search-plus"></i></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipment -->
+      <div class="svc-detail-section" id="detail-equipment">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Professional Tools</div>
+              <h2>Cleaning Equipment</h2>
+              <p class="detail-desc">Supply and rental of professional-grade cleaning equipment for all industrial, commercial, and residential cleaning applications.</p>
+              <p class="detail-desc">From high-pressure washers to industrial vacuum systems, we provide the right equipment for every cleaning challenge.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> High-Pressure Washers</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Industrial Vacuums</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Floor Scrubbers &amp; Polishers</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Steam Cleaning Machines</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> HEPA Filtration Systems</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Equipment Rental &amp; Service</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Request Equipment</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Equipment Team</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/CE1.jpeg" alt="Cleaning Equipment" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Medical -->
+      <div class="svc-detail-section" id="detail-medical">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/ME1.jpeg" alt="Medical Equipment" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Healthcare Solutions</div>
+              <h2>Medical Equipment &amp; Disposables</h2>
+              <p class="detail-desc">Supply of certified medical equipment and healthcare disposables including AEDs, PPE, first aid kits, and clinical support supplies.</p>
+              <p class="detail-desc">All medical equipment supplied meets Saudi health authority requirements and international quality certifications.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> AED Defibrillators</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> First Aid Kits &amp; Supplies</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> PPE &amp; Safety Gear</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Wheelchairs &amp; Mobility Aids</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Clinical Disposables</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Healthcare Consumables</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Request Supplies</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Medical Team</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Electrical -->
+      <div class="svc-detail-section" id="detail-electrical">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Electrical Works</div>
+              <h2>Electrical Fittings &amp; Fixtures Repairing &amp; Maintenance</h2>
+              <p class="detail-desc">Professional electrical maintenance and repair services ensuring safe, efficient, and compliant electrical systems across all facility types.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Electrical Fault Finding</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Lighting Installation &amp; Repair</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Panel Board Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Power Socket &amp; Fittings</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Preventive Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> SASO Compliance</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Electrician</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Call Now</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/service/Electrical Fittings &amp; Fixtures Repairing &amp; Maintenance 1.png" alt="Electrical" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glass Aluminum -->
+      <div class="svc-detail-section" id="detail-glass-aluminum">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/service/Glass &amp; Aluminum Installation &amp; Maintenance 1.png" alt="Glass &amp; Aluminum" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Glass Works</div>
+              <h2>Glass &amp; Aluminum Installation &amp; Maintenance</h2>
+              <p class="detail-desc">Expert glass and aluminum installation and maintenance for commercial and residential properties, ensuring structural integrity and aesthetic quality.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Glass Door Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Aluminum Partitions</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Curtain Wall Systems</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Window Replacement</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Shopfront Glazing</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Structural Glazing</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Assessment</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Call Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HVAC -->
+      <div class="svc-detail-section" id="detail-hvac">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Climate Control</div>
+              <h2>Air-Conditioning, Ventilation &amp; Air Filtration Systems</h2>
+              <p class="detail-desc">Complete HVAC installation and maintenance services ensuring optimal climate control and air quality in commercial and industrial facilities.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> AC Installation &amp; Commissioning</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Ventilation System Design</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Air Filtration &amp; Purification</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> HVAC Preventive Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Chiller Plant Maintenance</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Energy Efficiency Audits</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Schedule Service</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> HVAC Team</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/service/Air-Conditioning, Ventilation &amp; Air Filtration Systems 1.png" alt="HVAC" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plumbing -->
+      <div class="svc-detail-section" id="detail-plumbing">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/service/Plumbing &amp; Sanitary Installation1.png" alt="Plumbing" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Plumbing Works</div>
+              <h2>Plumbing &amp; Sanitary Installation</h2>
+              <p class="detail-desc">Professional plumbing installation and maintenance with guaranteed leak-free workmanship and full compliance with Saudi building codes.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Full Plumbing Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Pipe Replacement &amp; Repair</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Sanitary Fixture Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Drainage System Design</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Leak Detection &amp; Repair</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> SASO Code Compliance</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Plumber</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Emergency Line</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carpentry -->
+      <div class="svc-detail-section" id="detail-carpentry">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Wood Works</div>
+              <h2>Carpentry &amp; Wood Flooring Works</h2>
+              <p class="detail-desc">Custom carpentry and wood flooring solutions from skilled craftsmen, delivering precision joinery and premium finishes for all interior spaces.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Custom Furniture &amp; Joinery</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Wood Flooring Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Door &amp; Frame Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Cabinet &amp; Wardrobe Making</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Ceiling Board Works</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Repair &amp; Restoration</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Quote</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Carpentry Team</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/service/Carpentry &amp; Wood Flooring Works1.png" alt="Carpentry" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painting -->
+      <div class="svc-detail-section" id="detail-painting">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/service/Painting Contracting1.png" alt="Painting" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Painting Works</div>
+              <h2>Painting Contracting</h2>
+              <p class="detail-desc">Interior and exterior painting services with premium, durable finishes using top-quality paints and professional application techniques.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Interior Wall Painting</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Exterior Facade Painting</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Epoxy Floor Coatings</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Waterproofing Coatings</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Anti-Corrosion Painting</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Texture &amp; Decorative Finishes</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Book Painters</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Painting Team</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fire & Safety -->
+      <div class="svc-detail-section" id="detail-fire-safety">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-content">
+              <div class="label">Life Safety</div>
+              <h2>Fire &amp; Safety Systems</h2>
+              <p class="detail-desc">Complete fire safety system installation, inspection, and maintenance services ensuring full Saudi Civil Defence compliance and protection of life and property.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Fire Alarm Systems</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Sprinkler System Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Fire Extinguisher Supply</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Emergency Exit Systems</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Civil Defence Inspection</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Annual Maintenance Contracts</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Get Safety Audit</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Safety Team</a>
+              </div>
+            </div>
+            <div class="detail-visual"><img src="./image/service/Fire &amp; Safety Systems1.png" alt="Fire Safety" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swimming Pools -->
+      <div class="svc-detail-section" id="detail-swimming-pools">
+        <div class="detail-container">
+          <button class="svc-back-btn" onclick="window.location.hash='';"><i class="fas fa-arrow-left"></i> Back to Services</button>
+          <div class="detail-grid">
+            <div class="detail-visual"><img src="./image/service/Swimming Pools Installation Works1.png" alt="Swimming Pools" loading="lazy"></div>
+            <div class="detail-content">
+              <div class="label">Aquatic Solutions</div>
+              <h2>Swimming Pools Installation Works</h2>
+              <p class="detail-desc">Design and installation of premium swimming pools for residential, commercial, and hospitality clients, with full O&amp;M services available.</p>
+              <div class="detail-features">
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Pool Design &amp; Engineering</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Pool Construction</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Filtration System Installation</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Lighting &amp; Water Features</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Water Chemistry Management</div>
+                <div class="feature-item"><i class="fas fa-check-circle"></i> Pool Cleaning &amp; Maintenance</div>
+              </div>
+              <div class="detail-actions">
+                <a href="contact.html" class="btn btn-fire">Design My Pool</a>
+                <a href="tel:920066041" class="btn btn-glass"><i class="fas fa-phone"></i> Pool Team</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /services-detail-wrap -->
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><img src="image/logo.webp" alt="TideLine Logo" class="logo-img footer-logo" loading="lazy"></a>
+        <p>Advanced cleaning and maintenance solutions for industrial, commercial, and residential sectors across the Kingdom of Saudi Arabia.</p>
+        <div class="social-row">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#division-cleaning">Cleaning Division</a></li>
+          <li><a href="services.html#division-maintenance">Maintenance Division</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li><i class="fas fa-phone"></i><a href="tel:920066041">920066041</a></li>
+          <li><i class="fas fa-envelope"></i><a href="mailto:info@tidelinesa.com">info@tidelinesa.com</a></li>
+          <li><i class="fas fa-globe"></i><a href="https://www.tidelinesa.com" target="_blank" rel="noopener noreferrer">www.tidelinesa.com</a></li>
+          <li><i class="fas fa-map-marker-alt"></i><span>Jeddah &middot; Dammam &middot; Riyadh &middot; Jubail &middot; Tabuk</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Tideline Company for Cleaning. All Rights Reserved.</p>
+      <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/966530395750" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <script src="main.js"></script>
+</body>
+</html>
